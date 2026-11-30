@@ -21,9 +21,9 @@ class Game {
 }
 
 const games = <Game>[
-  Game('GRAN TURISMO 7', 'THE REAL DRIVING SIMULATOR', [Color(0xFF101C37), Color(0xFF286A9B), Color(0xFFB92E35)], 'GT7'),
-  Game('FORZA HORIZON 6', 'JAPAN • HORIZON FESTIVAL', [Color(0xFFEF6B43), Color(0xFFE9B45A), Color(0xFF375C76)], 'FH6', image: 'https://store-images.s-microsoft.com/image/apps.47378.13758467164481545.c998f207-34a5-4a78-8843-178e2acdf371.a6be6fee-fc3c-4547-9b9a-478ba3fd0d81?w=900'),
-  Game('THE CREW MOTORFEST', 'DRIVE THE FESTIVAL', [Color(0xFF04A7B7), Color(0xFF38C68D), Color(0xFFFF963F)], 'TCM', image: 'https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7DiCOQ3GnZhqEALF3sX6Kf/6d6ad97215dcd046fd1daa6e13b787a3/TCM_Packshot.jpg'),
+  Game('GRAN TURISMO 7', 'THE REAL DRIVING SIMULATOR', [Color(0xFF101C37), Color(0xFF286A9B), Color(0xFFB92E35)], 'GT7', image: 'https://www.pcrichard.com/dw/image/v2/BFXM_PRD/on/demandware.static/-/Sites-pcrichard-master-product-catalog/default/dwfe856908/images/hires/Z_711719541127.jpg?sh=800&sm=fit&sw=800'),
+  Game('FORZA HORIZON 6', 'JAPAN • HORIZON FESTIVAL', [Color(0xFFEF6B43), Color(0xFFE9B45A), Color(0xFF375C76)], 'FH6', image: 'https://www.infobae.com/resizer/v2/A4LFJESG3BADNNZMF273TJGZZM.jpeg?auth=3191914664d901514eebb5d1ab6ddb64e460247a4c989b1820f0c7406d85fc1a&height=1200&quality=85&smart=true&width=1200'),
+  Game('THE CREW MOTORFEST', 'DRIVE THE FESTIVAL', [Color(0xFF04A7B7), Color(0xFF38C68D), Color(0xFFFF963F)], 'TCM', image: 'https://images.everyeye.it/img-notizie/the-crew-motorfest-racing-open-world-ubisoft-non-segreti-video-4k-v3-654780-1200x1200.webp'),
 ];
 
 class DashboardPage extends StatefulWidget {
